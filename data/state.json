@@ -429,6 +429,17 @@
       },
       "bios": [
         {
+          "key": "3503",
+          "version": "3503",
+          "title": "",
+          "release_date": "2026/12/04",
+          "beta": false,
+          "file_size": "15.73 MB",
+          "description": "1. Fixed a boot hang with certain storage devices.\n2. System performance improvement.\nUpdating this BIOS will simultaneously update the corresponding Intel ME to version 19.0.11.2289v0.4.The ME version will remain updated even if you roll back to an older BIOS later. We recommend using EZ Flash to update the BIOS, as it supports ZIP format and auto-updates the ME. If using USB BIOS FlashBack, ensure the ME version matches the BIOS version and rename the BIOS file with BIOSRenamer before proceeding.\nBefore running the USB BIOS Flashback tool, please rename the BIOS file (A5583.CAP) using BIOSRenamer.",
+          "sha256": "94C7E222E5CD9DC9700BD042B7FCD0DC21778CF4B59FD264C52EC8B8AA9DEDED",
+          "download_path": "/pub/ASUS/mb/BIOS/ROG-STRIX-Z890-A-GAMING-WIFI-ASUS-3503.ZIP"
+        },
+        {
           "key": "3401",
           "version": "3401",
           "title": "",
