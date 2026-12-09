@@ -116,6 +116,12 @@
       "intel_me": [],
       "cpu_qvl": [
         {
+          "cpu": "Ryzen 3 8295GE (3.4GHz, 35W, 8MB, 4, A0)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
           "cpu": "Ryzen 3 8300G (3.45GHz, 65W, 8MB, 4, A0)",
           "pcb_version": "all",
           "bios_version": "all",
@@ -125,6 +131,12 @@
           "cpu": "Ryzen 3 8300GE (3.5GHz, 35W, 8MB, 4, A0)",
           "pcb_version": "all",
           "bios_version": "all",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 3 PRO 8295GE (3.4GHz, 35W, 8MB, 4, A0)",
+          "pcb_version": "all",
+          "bios_version": "1204",
           "memo": ""
         },
         {
@@ -182,9 +194,27 @@
           "memo": ""
         },
         {
+          "cpu": "Ryzen 5 8395F (4.1GHz, 65W, 16MB, 6, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
           "cpu": "Ryzen 5 8400F (4.2GHz, 65W, 16MB, 6, A2)",
           "pcb_version": "all",
           "bios_version": "all",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 5 8495G (3.4GHz, 65W, 16MB, 6, A0)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 5 8495GE (3.3GHz, 35W, 16MB, 6, A0)",
+          "pcb_version": "all",
+          "bios_version": "1204",
           "memo": ""
         },
         {
@@ -197,6 +227,12 @@
           "cpu": "Ryzen 5 8500GE (3.4GHz, 35W, 16MB, 6, A0)",
           "pcb_version": "all",
           "bios_version": "all",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 5 8595G (4.2GHz, 65W, 16MB, 6, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
           "memo": ""
         },
         {
@@ -230,6 +266,18 @@
           "memo": ""
         },
         {
+          "cpu": "Ryzen 5 PRO 8495G (3.4GHz, 65W, 16MB, 6, A0)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 5 PRO 8495GE (3.3GHz, 35W, 16MB, 6, A0)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
           "cpu": "Ryzen 5 PRO 8500G (3.55GHz, 65W, 16MB, 6, A0)",
           "pcb_version": "all",
           "bios_version": "all",
@@ -239,6 +287,12 @@
           "cpu": "Ryzen 5 PRO 8500GE (3.4GHz, 35W, 16MB, 6, A0)",
           "pcb_version": "all",
           "bios_version": "all",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 5 PRO 8595G (4.2GHz, 65W, 16MB, 6, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
           "memo": ""
         },
         {
@@ -284,6 +338,18 @@
           "memo": ""
         },
         {
+          "cpu": "Ryzen 7 8695F (4.0GHz, 65W, 16MB, 8, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 7 8695G (4.1GHz, 65W, 16MB, 8, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
           "cpu": "Ryzen 7 8700F (4.1GHz, 65W, 16MB, 8, A2)",
           "pcb_version": "all",
           "bios_version": "all",
@@ -323,6 +389,18 @@
           "cpu": "Ryzen 7 PRO 7745 (3.8GHz, 65W, 32MB, 8, B2)",
           "pcb_version": "all",
           "bios_version": "all",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 7 PRO 8695G (4.1GHz, 65W, 16MB, 8, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
+          "memo": ""
+        },
+        {
+          "cpu": "Ryzen 7 PRO 8695GE (3.5GHz, 35W, 16MB, 8, A2)",
+          "pcb_version": "all",
+          "bios_version": "1204",
           "memo": ""
         },
         {
